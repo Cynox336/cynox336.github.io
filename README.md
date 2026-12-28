@@ -1,4 +1,4 @@
-# Jonathan Ruiz - Full Stack Developer Portfolio
+# Jonathan Ruiz - Front-End Developer Portfolio
 
 Personal portfolio website built with clean, accessible, semantic HTML5, modern CSS, and vanilla JavaScript (no build step or external dependencies required). Designed to be hosted on GitHub Pages.
 
@@ -11,8 +11,8 @@ Personal portfolio website built with clean, accessible, semantic HTML5, modern 
 - **Lightweight & Fast:** Pure HTML, CSS, and vanilla JS with zero dependencies.
 - **Responsive Design:** Optimized for mobile, tablet, and desktop screens with CSS Grid and Flexbox.
 - **Dark Mode:** Supports automatic system preference (`prefers-color-scheme`) and manual toggle with `localStorage` persistence.
-- **Accessibility (a11y):** ARIA landmarks, focus-visible states, keyboard-navigable carousel, and semantic markup.
-- **Project Showcase:** Interactive image gallery and native `<dialog>` video modal for project demos.
+- **Accessibility (a11y):** ARIA landmarks, focus-visible states, AA color contrast, and semantic markup.
+- **Project Showcase:** Featured project with live demo and an image gallery per project.
 
 ---
 
@@ -22,12 +22,11 @@ Personal portfolio website built with clean, accessible, semantic HTML5, modern 
 portfolio/
 ├── index.html              # Main HTML document
 ├── styles.css              # Global styles and responsive layout
-├── script.js               # Theme toggle, carousel, modal, and gallery logic
+├── script.js               # Theme toggle and gallery logic
 ├── README.md               # Repository documentation
 └── src/
-    ├── cv/                 # Resume / CV PDF files
-    ├── img/                # Project screenshots and thumbnails (.webp / .png)
-    └── video/              # Demo video recordings (.mp4)
+    ├── cv/                 # Resume / CV PDF files and cv.html, the source of the current PDF
+    └── img/                # Project screenshots and thumbnails (.webp), sharing image (og.png)
 ```
 
 ---
@@ -35,8 +34,7 @@ portfolio/
 ## 🖼️ Media & Asset Guidelines
 
 - **Screenshots:** Placed in `src/img/`. Recommended format is `.webp` with `-thumb.webp` companion thumbnails for fast loading.
-- **Demo Videos:** Placed in `src/video/` (e.g. `aura-demo.mp4`). Recommended codec is H.264 MP4 under 20 MB.
-- **CV / Resume:** Stored in `src/cv/CV_Jonathan_Ruiz_Full_Stack_Junior.pdf`.
+- **CV / Resume:** Edit `src/cv/cv.html`, then print it to PDF as `src/cv/CV_Jonathan_Ruiz_Front_End_Junior.pdf`.
 
 ---
 
@@ -58,4 +56,4 @@ Then visit `http://localhost:8000`.
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.
