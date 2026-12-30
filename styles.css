@@ -116,6 +116,15 @@ html:has(.viewer[open]){overflow:hidden}
 .viewer-bar p{min-width:11rem;margin:0;text-align:center}
 .viewer-bar span{color:#B9C4DA;white-space:nowrap}
 
+@media (max-width:640px){
+  .top{gap:.2rem 1rem;padding:.8rem 0 .4rem}
+  .top nav{order:1;width:100%;justify-content:space-between;gap:0 .6rem}
+  .top nav a{padding:.5rem 0;font-size:.98rem}
+  .top .nav-extra,.hero .showcase{display:none}
+  .hero{padding-top:1.8rem}
+  .hero .actions{display:grid;grid-template-columns:1fr 1fr}
+  .hero .btn{padding-inline:.5rem;text-align:center}
+}
 @media (max-width:800px){
   .hero,.project{grid-template-columns:1fr}
   .project:nth-of-type(odd):not(.featured) .frame{order:0}
