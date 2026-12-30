@@ -99,6 +99,23 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--mute
 .small-projects p{margin:.3rem 0 0}
 h4{font:600 1.15rem var(--display);color:var(--ink);margin:0}
 
+.zoom{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shot .zoom:focus-visible{outline-offset:-5px}
+.zoom-hint{position:absolute;right:.6rem;bottom:.6rem;padding:.15rem .65rem;border-radius:6px;background:#14284B;color:#fff;font:600 .95rem var(--body)}
+.zoom:hover .zoom-hint{background:#2460C8}
+html:has(.viewer[open]){overflow:hidden}
+.viewer{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:1rem;border:0;background:#0B1220;color:#fff}
+.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:.8rem}
+.viewer :focus-visible{outline-color:#8FB5FF}
+.viewer button{min-width:44px;min-height:44px;padding:.3rem 1rem;border:2px solid #5A6C96;border-radius:8px;background:#1A2745;color:#fff;font:600 1.05rem var(--body);cursor:pointer}
+.viewer button:hover{border-color:#fff}
+.viewer-close{justify-self:end}
+.viewer-pane{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;min-height:0;overflow:auto;min-width:0}
+.viewer-pane img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.viewer-bar{display:flex;justify-content:center;align-items:center;gap:1rem}
+.viewer-bar p{min-width:11rem;margin:0;text-align:center}
+.viewer-bar span{color:#B9C4DA;white-space:nowrap}
+
 @media (max-width:800px){
   .hero,.project{grid-template-columns:1fr}
   .project:nth-of-type(odd):not(.featured) .frame{order:0}
@@ -106,6 +123,10 @@ h4{font:600 1.15rem var(--display);color:var(--ink);margin:0}
   .project.featured .points{grid-column:1;grid-row:auto}
   .stack div{grid-template-columns:1fr;gap:.2rem}
   .frame{box-shadow:6px 6px 0 var(--shadow)}
+}
+@media (max-width:800px) and (orientation:portrait){
+  .viewer-pane{place-items:center start}
+  .viewer-pane img{max-width:none;max-height:none;height:min(420px,60vh);width:auto}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
