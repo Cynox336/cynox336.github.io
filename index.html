@@ -56,11 +56,23 @@
           <a class="btn" href="https://linkedin.com/in/jonathan-rp/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <a class="frame showcase" href="https://helpdesk-three-cyan.vercel.app" target="_blank" rel="noopener">
-        <span class="bar" aria-hidden="true"></span>
-        <span class="shot"><img src="src/img/helpdesk-lista.webp" alt="Lista de incidencias de HelpDesk" width="1280" height="640" fetchpriority="high" decoding="async"></span>
-        <span class="caption"><strong>HelpDesk</strong> Probar la demo, sin registro</span>
-      </a>
+      <div class="collage">
+        <a class="frame showcase" href="https://helpdesk-three-cyan.vercel.app" target="_blank" rel="noopener">
+          <span class="bar" aria-hidden="true"></span>
+          <span class="shot"><img src="src/img/helpdesk-lista.webp" alt="Lista de incidencias de HelpDesk" width="1280" height="640" fetchpriority="high" decoding="async"></span>
+          <span class="caption"><strong>HelpDesk</strong> Probar la demo, sin registro</span>
+        </a>
+        <a class="frame showcase" href="#bis-tracker">
+          <span class="bar" aria-hidden="true"></span>
+          <span class="shot"><img src="src/img/bis-tracker-personaje.webp" alt="Ficha de un personaje en Bis Tracker" width="1280" height="640" decoding="async"></span>
+          <span class="caption"><strong>Bis Tracker</strong></span>
+        </a>
+        <a class="frame showcase" href="#popchat">
+          <span class="bar" aria-hidden="true"></span>
+          <span class="shot"><img src="src/img/popchat-chat.webp" alt="Chat de Twitch en PopChat Overlay" width="1280" height="640" decoding="async"></span>
+          <span class="caption"><strong>PopChat Overlay</strong></span>
+        </a>
+      </div>
     </section>
 
     <section id="projects" aria-labelledby="t-projects">
@@ -275,11 +287,72 @@
     <section id="skills" aria-labelledby="t-skills">
       <h2 id="t-skills">Tecnologías</h2>
       <dl class="stack">
-        <div><dt>Front-end</dt><dd>React, TypeScript, JavaScript, HTML, CSS, Tailwind, TanStack Query, React Hook Form, Bootstrap, jQuery, WordPress</dd></div>
-        <div><dt>Tests y calidad</dt><dd>Vitest, Testing Library, Playwright, accesibilidad, GitHub Actions</dd></div>
-        <div><dt>Back-end</dt><dd>Python, FastAPI, Django, Flask, Supabase, SQL, MySQL, SQLite</dd></div>
-        <div><dt>Forma de trabajo</dt><dd>Git, GitHub, metodología ágil, revisión de código</dd></div>
-        <div><dt>Diseño</dt><dd>Photoshop, Adobe InDesign, Adobe Premiere</dd></div>
+        <div>
+          <dt>Front-end</dt>
+          <dd>
+            <ul class="tags">
+              <li class="key">React</li>
+              <li class="key">TypeScript</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Tailwind</li>
+              <li>TanStack Query</li>
+              <li>React Hook Form</li>
+              <li>Bootstrap</li>
+              <li>jQuery</li>
+              <li>WordPress</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Tests y calidad</dt>
+          <dd>
+            <ul class="tags">
+              <li>Vitest</li>
+              <li>Testing Library</li>
+              <li>Playwright</li>
+              <li>Accesibilidad</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Back-end</dt>
+          <dd>
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Django</li>
+              <li>Flask</li>
+              <li>Supabase</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Forma de trabajo</dt>
+          <dd>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Metodología ágil</li>
+              <li>Revisión de código</li>
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Diseño</dt>
+          <dd>
+            <ul class="tags">
+              <li>Photoshop</li>
+              <li>Adobe InDesign</li>
+              <li>Adobe Premiere</li>
+            </ul>
+          </dd>
+        </div>
       </dl>
     </section>
 
@@ -287,20 +360,24 @@
       <h2 id="t-education">Formación</h2>
       <article class="job">
         <h3>Bootcamp de Programación (250 h)</h3>
-        <p class="when">Factoría F5, Cruz Roja. <time datetime="2026-08">Agosto</time> a <time datetime="2026-10">octubre 2026</time></p>
+        <p class="org">Factoría F5, Cruz Roja</p>
+        <p class="when"><time datetime="2026-08">Agosto</time> a <time datetime="2026-10">octubre 2026</time></p>
         <p>Proyectos del curso desarrollados con metodología ágil.</p>
       </article>
       <article class="job">
         <h3>Bootcamp de Programación web Python y IA (365 h)</h3>
-        <p class="when">Fundació esplai, Enfocat. <time datetime="2024-09">Septiembre</time> a <time datetime="2024-12">diciembre 2024</time></p>
+        <p class="org">Fundació esplai, Enfocat</p>
+        <p class="when"><time datetime="2024-09">Septiembre</time> a <time datetime="2024-12">diciembre 2024</time></p>
       </article>
       <article class="job">
         <h3>Bootcamp de Programación web Front-End (450 h)</h3>
-        <p class="when">PIMEC, Projecte Singulars. <time datetime="2023-02">Febrero</time> a <time datetime="2023-06">junio 2023</time></p>
+        <p class="org">PIMEC, Projecte Singulars</p>
+        <p class="when"><time datetime="2023-02">Febrero</time> a <time datetime="2023-06">junio 2023</time></p>
       </article>
       <article class="job">
         <h3>Python Essentials 1</h3>
-        <p class="when">Certificación de Cisco y OpenEDG Python Institute</p>
+        <p class="org">Cisco y OpenEDG Python Institute</p>
+        <p class="when">Certificación</p>
         <p><a href="https://www.credly.com/badges/23026e97-dd94-4da5-a6a9-858437c64cf7" target="_blank" rel="noopener">Ver la credencial</a></p>
       </article>
       <p class="langs">Idiomas: castellano y catalán nativo, inglés nivel alto.</p>
