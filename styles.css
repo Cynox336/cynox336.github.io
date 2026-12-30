@@ -91,6 +91,10 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--mute
 .project.featured h3,.project.featured .context,.project.featured .context+p,.project.featured .tags,.project.featured .links{grid-column:1}
 .project.featured .points{grid-column:2;grid-row:1/span 5}
 .project.featured .frame{box-shadow:10px 10px 0 var(--shadow)}
+.decisions{grid-column:1/-1;margin-top:1rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.decisions dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem 2rem;margin:.9rem 0 0}
+.decisions dt{color:var(--ink);font-weight:600}
+.decisions dd{margin:.2rem 0 0}
 .points{margin:0 0 1rem;padding-left:1.2rem;display:grid;gap:.6rem}
 .points li::marker{color:var(--blue)}
 
@@ -128,7 +132,7 @@ html:has(.viewer[open]){overflow:hidden}
 @media (max-width:800px){
   .hero,.project{grid-template-columns:1fr}
   .project:nth-of-type(odd):not(.featured) .frame{order:0}
-  .project.featured>div,.small-projects{grid-template-columns:1fr}
+  .project.featured>div,.small-projects,.decisions dl{grid-template-columns:1fr}
   .project.featured .points{grid-column:1;grid-row:auto}
   .stack div{grid-template-columns:1fr;gap:.2rem}
   .frame{box-shadow:6px 6px 0 var(--shadow)}

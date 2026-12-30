@@ -82,8 +82,8 @@
           <p class="context">Proyecto personal, diciembre 2026</p>
           <p>Panel de atención al cliente para gestionar incidencias, ambientado en un gremio de aventureros. La idea viene de mi trabajo como teleoperador, gestionando incidencias con un CRM.</p>
           <ul class="points">
-            <li>Dos roles, agente y supervisor, con permisos aplicados en la base de datos.</li>
-            <li>Búsqueda, filtros, orden y paginación guardados en la URL.</li>
+            <li>Dos roles, agente y supervisor, con permisos distintos.</li>
+            <li>Búsqueda, filtros, orden y paginación.</li>
             <li>Formularios validados, comentarios e historial de cambios.</li>
             <li>Tests automáticos y revisión de accesibilidad en cada subida.</li>
           </ul>
@@ -98,6 +98,23 @@
             <li>GitHub Actions</li>
           </ul>
           <p class="links"><a class="btn primary" href="https://helpdesk-three-cyan.vercel.app" target="_blank" rel="noopener" aria-label="Probar la demo: HelpDesk">Probar la demo</a> <a class="btn" href="https://github.com/Cynox336/Helpdesk" target="_blank" rel="noopener" aria-label="Ver el código: HelpDesk">Ver el código</a></p>
+          <div class="decisions">
+            <h4>Qué decidí y por qué</h4>
+            <dl>
+              <div>
+                <dt>Los filtros van en la URL</dt>
+                <dd>Al recargar no se pierden, y puedes pasar el enlace a un compañero para que vea la misma búsqueda.</dd>
+              </div>
+              <div>
+                <dt>Los permisos están en la base de datos</dt>
+                <dd>Cada agente edita solo sus incidencias y el supervisor, todas. Ocultar un botón no basta, porque el navegador se puede manipular.</dd>
+              </div>
+              <div>
+                <dt>Un gremio en vez de una oficina</dt>
+                <dd>Es una demo propia y quise que fuera divertida de probar. Por debajo funciona como un gestor normal.</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </article>
       <article class="project" id="bis-tracker">
